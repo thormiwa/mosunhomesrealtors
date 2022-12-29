@@ -1,2 +1,4 @@
 env
 newenv
+config.bat
+node_modules
